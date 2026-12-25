@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jhyang98-ux.github.io/clean-air-lab/sitemap.xml
