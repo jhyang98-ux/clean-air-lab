@@ -291,7 +291,7 @@ body{background:#fff}
 <header class="nav">
   <div class="nav-inner">
     <a class="brand" href="#"><b>Clean Air Making Laboratory</b><span>맑은공기재현실험실 · CNU</span></a>
-    <nav class="nav-links" id="navLinks"><a href="#about">소개</a><a href="#research">연구</a><a href="#members">구성원</a><a href="#publications">논문·특허</a><a href="#join">모집</a></nav>
+    <nav class="nav-links" id="navLinks"><a href="#research">연구</a><a href="#members">구성원</a><a href="#publications">논문·특허</a><a href="#join">모집</a></nav>
     <a class="nav-lang" href="index-en.html">EN</a>
     <a class="nav-cta" href="#join">대학원생 모집</a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
@@ -317,7 +317,7 @@ body{background:#fff}
   </div>
 </section>
 
-<section class="section page" data-page="about" id="about">
+<section class="section page" data-page="home" id="about">
   <div class="container">
     <div class="about-grid">
       <aside class="pi-card">
@@ -611,7 +611,7 @@ if(tg){tg.addEventListener('click',function(){nl.classList.toggle('open')});
 nl.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nl.classList.remove('open')})});}
 
 (function(){
-  var pages={home:['home'],about:['about'],research:['research'],publications:['publications'],members:['members'],join:['join']};
+  var pages={home:['home'],research:['research'],publications:['publications'],members:['members'],join:['join']};
   function route(){
     var h=(location.hash||'').replace('#','');
     if(!pages[h]) h='home';
